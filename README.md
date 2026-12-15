@@ -1,1 +1,1 @@
-# student_placement_system
+# Student Placement and Recruitment Management System
